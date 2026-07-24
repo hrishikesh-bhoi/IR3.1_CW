@@ -29,7 +29,7 @@ export default function App() {
         </article>
         <article>
           <h2>Blog 2</h2>
-          <img src="https://placehold.co/500x200" alt="blog2" />
+          <img src="https://placehold.co/500x200" alt="blog2" className="img-fluid rounded" />
           <p>Posted on February 18, 2024 by Jane Smith</p>
           <p>
             Lorem Ipsum is simply dummy text of the printing and typesetting
